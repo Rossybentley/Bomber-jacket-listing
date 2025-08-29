@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bomber Jacket Listing</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <header class="header">
+        <div class="logo">DEXTER</div>
+        <nav class="nav-links">
+          <a href="#">Market</a>
+          <a href="#">Real Estate</a>
+          <a href="#">Automobile</a>
+          <a href="#">Jobs</a>
+        </nav>
+        <div class="header-actions">
+          <button class="new-listing">
+            <ion-icon name="add-outline"></ion-icon> New Listing
+          </button>
+          <div class="profile"></div>
+        </div>
+      </header>
+
+      <div class="breadcrumb" aria-label="Breadcrumb">
+        <span>Market</span> &gt; <span>Clothing</span> &gt;
+        <span>Lightweight Brown Bomber Jacket</span>
+      </div>
+
+      <main class="product-card">
+        <div class="product-img">
+          <img src="images/jacket.jpg" alt="Brown Bomber Jacket" />
+          <button class="find-similar">
+            <ion-icon name="search-outline"></ion-icon>
+            <span>Find Similar</span>
+          </button>
+          <button class="wishlist-btn">
+            <ion-icon name="heart-outline"></ion-icon>
+          </button>
+        </div>
+
+        <div class="product-info">
+          <h2>Lightweight Brown Bomber Jacket</h2>
+          <p class="price">
+            $100 <span class="shipping">+$5.00 Shipping</span>
+          </p>
+
+          <div class="quantity-total">
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" min="1" value="1" />
+            <p class="total">Total: $105.00</p>
+          </div>
+
+          <div class="buttons">
+            <button class="buy-now">
+              <ion-icon name="cart-outline"></ion-icon> Buy Now
+            </button>
+            <button class="contact-seller">
+              <ion-icon name="mail-outline"></ion-icon> Contact Seller
+            </button>
+          </div>
+
+          <div class="tags">
+            <span
+              ><ion-icon name="color-palette-outline"></ion-icon> Brown</span
+            >
+            <span><ion-icon name="resize-outline"></ion-icon> S Size</span>
+            <span><ion-icon name="woman-outline"></ion-icon> Women</span>
+            <span><ion-icon name="sparkles-outline"></ion-icon> New</span>
+          </div>
+
+          <div class="desc">
+            <p class="desc-text short">
+              A stylish light bomber jacket, perfect for transitional seasons.
+              Made from breathable, water-resistant material with zip-up front,
+              side pockets, and a sleeve zip pocket. Ideal for layering in
+              spring or fall.
+            </p>
+            <button class="toggle-desc">Read More</button>
+          </div>
+
+          <div class="seller-info">
+            <div class="seller-img"></div>
+            <div>
+              <strong>Maria Johansson</strong><br />
+              <span class="stars">
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star"></ion-icon>
+                <ion-icon name="star-half-outline"></ion-icon> </span
+              >(4.8)
+            </div>
+            <button class="all-listings">
+              All Listings <ion-icon name="arrow-forward-outline"></ion-icon>
+            </button>
+          </div>
+        </div>
+      </main>
+
+      <section class="recommendation">
+        <h3>You might also like</h3>
+        <div class="recommend-grid">
+          <div class="item">
+            <img src="images/black leather jacket.jpg" alt="Black Jacket" />
+            <p>Black Leather Jacket</p>
+            <span>$85</span>
+          </div>
+          <div class="item">
+            <img src="images/denim jacket.jpg" alt="Denim Jacket" />
+            <p>Denim Jacket</p>
+            <span>$60</span>
+          </div>
+          <div class="item">
+            <img src="images/olive bomber jacket.jpg" alt="Olive Jacket" />
+            <p>Olive Bomber Jacket</p>
+            <span>$75</span>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
